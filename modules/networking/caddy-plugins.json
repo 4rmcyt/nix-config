@@ -1,7 +1,7 @@
 {
   "plugins": {
     "github.com/caddy-dns/cloudflare": "v0.2.4",
-    "github.com/hslatman/caddy-crowdsec-bouncer": "v0.15.0",
+    "github.com/hslatman/caddy-crowdsec-bouncer": "v0.15.1",
     "github.com/porech/caddy-maxmind-geolocation": "v1.0.3",
     "github.com/mholt/caddy-ratelimit": "v0.1.0"
   },
@@ -19,7 +19,7 @@
         "github.com/porech/caddy-maxmind-geolocation",
         "github.com/mholt/caddy-ratelimit"
       ],
-      "hash": "sha256-y+NumMYYtZgMIknYOSpZJF2PE/YAqDDIghs/qdAen4A="
+      "hash": "sha256-tturVG4tPNoxsIt9DMSrvMzCzU5QNGd6FjFBCxXrp+M="
     }
   }
 }
