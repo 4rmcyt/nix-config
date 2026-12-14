@@ -187,6 +187,7 @@
 
     environment.systemPackages = with pkgs; [
       curl
+      dix
       htop
       jq
       tcpdump
