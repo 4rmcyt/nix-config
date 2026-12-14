@@ -30,6 +30,8 @@
       server.trustednetworks = "127.0.0.1";
       auth.method = "Forms";
       auth.required = "Enabled";
+      # v5 lives on develop; main triggers the server-side "v5 is in beta" health warning.
+      update.branch = "develop";
     };
   };
 
