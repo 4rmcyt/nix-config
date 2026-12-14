@@ -91,7 +91,6 @@ in {
             region_name = cfg.derp.regionName;
             stun_listen_addr = "0.0.0.0:3478";
           };
-          auto_update_enabled = true;
           urls = ["https://controlplane.tailscale.com/derpmap/default"];
         };
 
