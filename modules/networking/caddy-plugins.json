@@ -1,14 +1,16 @@
 {
   "plugins": {
     "github.com/caddy-dns/cloudflare": "v0.2.4",
-    "github.com/hslatman/caddy-crowdsec-bouncer": "v0.15.1",
+    "github.com/hslatman/caddy-crowdsec-bouncer": "v0.15.2",
     "github.com/porech/caddy-maxmind-geolocation": "v1.0.3",
     "github.com/mholt/caddy-ratelimit": "v0.1.0"
   },
   "hosts": {
     "gcp-relay": {
-      "plugins": ["github.com/caddy-dns/cloudflare"],
-      "hash": "sha256-rpvV/CHi6aqTqJbMtoSDuOUIENkhOdXwbOiXtOkJEmw="
+      "plugins": [
+        "github.com/caddy-dns/cloudflare"
+      ],
+      "hash": "sha256-i43rOra4tvTQJzl9Zw+yQTLYwt37XxJWzsU9YG9Jev8="
     },
     "homeserver": {
       "plugins": [
@@ -17,7 +19,7 @@
         "github.com/porech/caddy-maxmind-geolocation",
         "github.com/mholt/caddy-ratelimit"
       ],
-      "hash": "sha256-tturVG4tPNoxsIt9DMSrvMzCzU5QNGd6FjFBCxXrp+M="
+      "hash": "sha256-EUpTd+gDzxZ/aORbkL7gp7J/BEA4owi7RfekKNSj8JY="
     }
   }
 }
