@@ -2,6 +2,7 @@
   pkgs,
   config,
   lib,
+  inputs,
   ...
 }: let
   secretsFile = ./../../../../secrets/common.yaml;
@@ -49,7 +50,7 @@
     };
     mcp-nixos = {
       type = "stdio";
-      command = lib.getExe pkgs.mcp-nixos;
+      command = lib.getExe inputs.mcp-nixos.packages.${pkgs.stdenv.hostPlatform.system}.default;
       args = [];
     };
     opentofu = {

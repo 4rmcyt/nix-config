@@ -125,7 +125,7 @@
 
       nodejs_22
 
-      python3
+      (builtins.removeAttrs python3 ["doc"]) # doc 3.14.11 broken: nixpkgs#607229
       uv
 
       rustup
